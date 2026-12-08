@@ -34,7 +34,8 @@ def age_word(user_age: int) -> str:
     return "лет"
 
 
-print(f"Отчет для пользователя: {user_name} {user_age} {age_word(user_age)}")
+age_form = age_word(user_age)
+print(f"Отчет для пользователя: {user_name} {user_age} {age_form}")
 print(f"Твой Индекс Массы Тела: {bmi}")
 print(f"Рекомендуемая норма воды: {water_l} л. в день")
 print("Расчет окончен. Будьте здоровы!")
