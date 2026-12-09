@@ -19,8 +19,9 @@ for attemps_age in range(1, MAX_ATTEMPS + 1):
         user_age = int(age_data)
         if user_age <= 0:
             raise print('ОШИБКА! Возраст не может быть отрицательным.')
-    except ValueError:
-        print('ОШИБКА! Введите количество полных лет(например 20).')
+    except ValueError as e:
+        print(f'ОШИБКА! {e} Осталось попыток {MAX_ATTEMPS - attemps_age}.')
+        print('Введите количество полных лет(например 20).')
     else:
         break
 else:
@@ -36,8 +37,9 @@ for attemps_weight in range(1, MAX_ATTEMPS + 1):
         user_weight = float(weight_data)
         if user_weight <= 0:
             raise print('ОШИБКА! Вес не может быть отрицательным.')
-    except ValueError:
-        print('ОШИБКА! Повторите ввод веса вашего тела: ')
+    except ValueError as e:
+        print(f'ОШИБКА! {e} Осталось попыток {MAX_ATTEMPS - attemps_weight}.')
+        print('Повторите ввод веса вашего тела (осталось попыток ): ')
     else:
         break
 else:
@@ -54,8 +56,9 @@ for attemps_height in range(1, MAX_ATTEMPS + 1):
         user_height = float(height_data)
         if user_height <= 0:
             raise print('ОШИБКА! Рост не может быть отрицательным.')
-    except ValueError:
-        print('ОШИБКА! Повторите ввод данных вашего роста: ')
+    except ValueError as e:
+        print(f'ОШИБКА! {e} Осталось попыток {MAX_ATTEMPS - attemps_height}.')
+        print('Повторите ввод данных вашего роста: ')
     else:
         break
 else:
